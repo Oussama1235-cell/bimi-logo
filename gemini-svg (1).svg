@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Circle for perfect square/circle fitting in email clients -->
+    <style>
+      .bg { fill: #1e293b; }
+      .accent-blue { fill: #2563eb; }
+      .accent-cyan { fill: #06b6d4; }
+      .white { fill: #ffffff; }
+    </style>
+  </defs>
+  
+  <!-- Base Background -->
+  <circle cx="256" cy="256" r="240" class="bg" />
+  
+  <!-- Shield / Security Layer (Representing Authentication) -->
+  <path d="M256,90 C310,90 380,70 380,70 C380,210 340,340 256,420 C172,340 132,210 132,70 C132,70 202,90 256,90 Z" class="accent-blue" />
+  
+  <!-- Verified Checkmark / Guarantee Background -->
+  <path d="M256,90 C290,90 380,70 380,70 C380,210 340,340 256,420 Z" class="accent-cyan" />
+  
+  <!-- Clean Mail Envelope (Representing Emailing/Inboxing) -->
+  <path d="M180,190 L332,190 C343,190 352,199 352,210 L352,310 C352,321 343,330 332,330 L180,330 C169,330 160,321 160,310 L160,210 C160,199 169,190 180,190 Z" class="white" />
+  
+  <!-- Envelope Lines / Wings -->
+  <path d="M162,200 L248,265 C253,269 259,269 264,265 L350,200" fill="none" stroke="#1e293b" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M165,320 L220,265" fill="none" stroke="#1e293b" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M347,320 L292,265" fill="none" stroke="#1e293b" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
